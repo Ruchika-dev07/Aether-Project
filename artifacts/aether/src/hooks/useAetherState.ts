@@ -2,6 +2,22 @@ import { create } from 'zustand';
 
 export type Mode = 'reality' | 'future' | 'alternative';
 
+export interface Shockwave {
+  id: string;
+  origin: [number, number, number];
+  color: string;
+  label: string;
+  createdAt: number;
+}
+
+export interface EchoRing {
+  id: string;
+  position: [number, number, number];
+  color: string;
+  radius: number;
+  rotation: [number, number, number];
+}
+
 interface AetherState {
   mode: Mode;
   setMode: (mode: Mode) => void;
@@ -9,11 +25,39 @@ interface AetherState {
   setHoveredNode: (node: string | null) => void;
   selectedNode: string | null;
   setSelectedNode: (node: string | null) => void;
-  momentum: number; // -1 to 1
+  momentum: number;
   setMomentum: (momentum: number) => void;
   showOpening: boolean;
   setShowOpening: (show: boolean) => void;
+
+  // Freeze Time
+  frozen: boolean;
+  setFrozen: (frozen: boolean) => void;
+
+  // Become the Ball
+  insideBall: boolean;
+  setInsideBall: (inside: boolean) => void;
+
+  // Shockwaves — from goals/cards/key events
+  shockwaves: Shockwave[];
+  addShockwave: (sw: Omit<Shockwave, 'id' | 'createdAt'>) => void;
+  removeShockwave: (id: string) => void;
+
+  // Echo Rings — permanent event history
+  echoRings: EchoRing[];
+  addEchoRing: (ring: Omit<EchoRing, 'id'>) => void;
+
+  // Space Vision mode
+  spaceVisionActive: boolean;
+  setSpaceVisionActive: (active: boolean) => void;
+
+  // Opportunity mode — nodes drift toward football
+  opportunityMode: boolean;
+  setOpportunityMode: (active: boolean) => void;
 }
+
+let uid = 0;
+const nextId = () => `${++uid}`;
 
 export const useAetherState = create<AetherState>((set) => ({
   mode: 'reality',
@@ -26,4 +70,36 @@ export const useAetherState = create<AetherState>((set) => ({
   setMomentum: (momentum) => set({ momentum }),
   showOpening: true,
   setShowOpening: (showOpening) => set({ showOpening }),
+
+  frozen: false,
+  setFrozen: (frozen) => set({ frozen }),
+
+  insideBall: false,
+  setInsideBall: (insideBall) => set({ insideBall }),
+
+  shockwaves: [],
+  addShockwave: (sw) =>
+    set((s) => ({
+      shockwaves: [
+        ...s.shockwaves,
+        { ...sw, id: nextId(), createdAt: Date.now() },
+      ],
+    })),
+  removeShockwave: (id) =>
+    set((s) => ({ shockwaves: s.shockwaves.filter((w) => w.id !== id) })),
+
+  echoRings: [],
+  addEchoRing: (ring) =>
+    set((s) => ({
+      echoRings: [
+        ...s.echoRings.slice(-15),
+        { ...ring, id: nextId() },
+      ],
+    })),
+
+  spaceVisionActive: false,
+  setSpaceVisionActive: (spaceVisionActive) => set({ spaceVisionActive }),
+
+  opportunityMode: false,
+  setOpportunityMode: (opportunityMode) => set({ opportunityMode }),
 }));

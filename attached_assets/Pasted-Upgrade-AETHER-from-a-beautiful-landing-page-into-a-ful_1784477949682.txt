@@ -1,0 +1,31 @@
+Upgrade AETHER from a beautiful landing page into a fully interactive demo.
+
+Do not redesign the existing aesthetic.
+
+Keep the premium editorial purple and cream visual language.
+
+Instead, add interactions that create "wow" moments for a two-minute hackathon demo.
+
+Implement the following:
+
+1. Clicking the football grows three animated Future Branches from the football itself, representing three AI-simulated futures (Goal, Counterattack, Set Piece). Animate them like growing roots with smooth spring physics.
+
+2. Add a "Freeze Time" button. When pressed, every particle, ribbon, and object freezes. The AI overlays animated tactical annotations explaining why the next key event is likely to happen.
+
+3. Add a "Become the Ball" mode. Double-clicking the football flies the camera inside the ball. The user now experiences the match from the football's perspective, with passing lanes rendered as glowing tunnels and defenders visualized as moving gravity fields.
+
+4. Add animated Momentum Shockwaves. Goals, cards, or key events trigger expanding rings that propagate through the universe and subtly move nearby floating objects.
+
+5. Replace static cubes with Opportunity Nodes that pulse and drift closer to the football when AI identifies a dangerous attacking opportunity.
+
+6. Add Decision Threads: each player emits animated flowing threads predicting their likely movement over the next five seconds. Threads continuously rewrite themselves.
+
+7. Add Space Vision mode. Empty dangerous spaces appear as translucent breathing bubbles that expand where AI predicts attacks will develop.
+
+8. Add Emotion Clouds representing Confidence, Pressure, Chaos, and Composure. These evolve dynamically rather than using numerical values.
+
+9. Every major event leaves behind permanent Echo Rings in the universe so the match visually accumulates its history over time.
+
+10. Add smooth cinematic camera paths and guided demo buttons so every interaction is visually impressive with minimal clicking.
+
+Focus on fluid animation, premium motion design, and creating unforgettable visual moments rather than adding conventional dashboards or charts.

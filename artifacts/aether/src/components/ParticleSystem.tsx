@@ -1,24 +1,25 @@
 import { useRef, useMemo } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
+import { useAetherState } from '@/hooks/useAetherState';
 
 export function ParticleSystem() {
+  const { frozen } = useAetherState();
   return (
     <group>
-      <DustParticles />
-      <StarParticles />
-      <FiberParticles />
+      <DustParticles frozen={frozen} />
+      <StarParticles frozen={frozen} />
+      <FiberParticles frozen={frozen} />
     </group>
   );
 }
 
-function DustParticles() {
+function DustParticles({ frozen }: { frozen: boolean }) {
   const count = 500;
   const meshRef = useRef<THREE.InstancedMesh>(null);
-  
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const particles = useMemo(() => {
-    return new Array(count).fill(0).map(() => ({
+  const particles = useMemo(() => (
+    Array.from({ length: count }, () => ({
       position: new THREE.Vector3(
         (Math.random() - 0.5) * 30,
         (Math.random() - 0.5) * 30,
@@ -28,22 +29,21 @@ function DustParticles() {
         (Math.random() - 0.5) * 0.005,
         (Math.random() - 0.5) * 0.005,
         (Math.random() - 0.5) * 0.005
-      )
-    }));
-  }, [count]);
+      ),
+    }))
+  ), [count]);
 
   useFrame(() => {
-    if (!meshRef.current) return;
-    particles.forEach((particle, i) => {
-      particle.position.add(particle.velocity);
-      if (particle.position.x > 15) particle.position.x = -15;
-      if (particle.position.x < -15) particle.position.x = 15;
-      if (particle.position.y > 15) particle.position.y = -15;
-      if (particle.position.y < -15) particle.position.y = 15;
-      if (particle.position.z > 15) particle.position.z = -15;
-      if (particle.position.z < -15) particle.position.z = 15;
-      
-      dummy.position.copy(particle.position);
+    if (!meshRef.current || frozen) return;
+    particles.forEach((p, i) => {
+      p.position.add(p.velocity);
+      if (p.position.x > 15) p.position.x = -15;
+      if (p.position.x < -15) p.position.x = 15;
+      if (p.position.y > 15) p.position.y = -15;
+      if (p.position.y < -15) p.position.y = 15;
+      if (p.position.z > 15) p.position.z = -15;
+      if (p.position.z < -15) p.position.z = 15;
+      dummy.position.copy(p.position);
       dummy.updateMatrix();
       meshRef.current!.setMatrixAt(i, dummy.matrix);
     });
@@ -58,27 +58,28 @@ function DustParticles() {
   );
 }
 
-function StarParticles() {
+function StarParticles({ frozen }: { frozen: boolean }) {
   const count = 1000;
   const meshRef = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const particles = useMemo(() => {
-    return new Array(count).fill(0).map(() => ({
+  const particles = useMemo(() => (
+    Array.from({ length: count }, () => ({
       position: new THREE.Vector3(
         (Math.random() - 0.5) * 40,
         (Math.random() - 0.5) * 40,
         (Math.random() - 0.5) * 40
       ),
       scale: Math.random() * 0.5 + 0.5,
-    }));
-  }, [count]);
+    }))
+  ), [count]);
 
   useFrame(({ clock }) => {
     if (!meshRef.current) return;
     const t = clock.getElapsedTime();
-    particles.forEach((particle, i) => {
-      dummy.position.copy(particle.position);
-      const s = particle.scale * (1 + Math.sin(t * 2 + i) * 0.3);
+    particles.forEach((p, i) => {
+      dummy.position.copy(p.position);
+      // Stars twinkle even when frozen — they're part of the background
+      const s = p.scale * (1 + Math.sin(t * 2 + i) * 0.3);
       dummy.scale.set(s, s, s);
       dummy.updateMatrix();
       meshRef.current!.setMatrixAt(i, dummy.matrix);
@@ -94,12 +95,12 @@ function StarParticles() {
   );
 }
 
-function FiberParticles() {
+function FiberParticles({ frozen }: { frozen: boolean }) {
   const count = 300;
   const meshRef = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const particles = useMemo(() => {
-    return new Array(count).fill(0).map(() => ({
+  const particles = useMemo(() => (
+    Array.from({ length: count }, () => ({
       position: new THREE.Vector3(
         (Math.random() - 0.5) * 20,
         (Math.random() - 0.5) * 20,
@@ -114,22 +115,20 @@ function FiberParticles() {
         (Math.random() - 0.5) * 0.01,
         (Math.random() - 0.5) * 0.01,
         (Math.random() - 0.5) * 0.01
-      )
-    }));
-  }, [count]);
+      ),
+    }))
+  ), [count]);
 
   useFrame(() => {
-    if (!meshRef.current) return;
-    particles.forEach((particle, i) => {
-      particle.position.y += 0.003;
-      if (particle.position.y > 10) particle.position.y = -10;
-      
-      particle.rotation.x += particle.rotationSpeed.x;
-      particle.rotation.y += particle.rotationSpeed.y;
-      particle.rotation.z += particle.rotationSpeed.z;
-
-      dummy.position.copy(particle.position);
-      dummy.rotation.copy(particle.rotation);
+    if (!meshRef.current || frozen) return;
+    particles.forEach((p, i) => {
+      p.position.y += 0.003;
+      if (p.position.y > 10) p.position.y = -10;
+      p.rotation.x += p.rotationSpeed.x;
+      p.rotation.y += p.rotationSpeed.y;
+      p.rotation.z += p.rotationSpeed.z;
+      dummy.position.copy(p.position);
+      dummy.rotation.copy(p.rotation);
       dummy.updateMatrix();
       meshRef.current!.setMatrixAt(i, dummy.matrix);
     });
