@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 
 export type Mode = 'reality' | 'future' | 'alternative';
+export type AppMode = 'universe' | 'matchbuddy';
 
 export interface Shockwave {
   id: string;
@@ -19,8 +20,14 @@ export interface EchoRing {
 }
 
 interface AetherState {
+  // App-level mode
+  appMode: AppMode;
+  setAppMode: (mode: AppMode) => void;
+
+  // Universe sub-mode
   mode: Mode;
   setMode: (mode: Mode) => void;
+
   hoveredNode: string | null;
   setHoveredNode: (node: string | null) => void;
   selectedNode: string | null;
@@ -29,6 +36,10 @@ interface AetherState {
   setMomentum: (momentum: number) => void;
   showOpening: boolean;
   setShowOpening: (show: boolean) => void;
+
+  // Match DNA panel
+  matchDnaOpen: boolean;
+  setMatchDnaOpen: (open: boolean) => void;
 
   // Freeze Time
   frozen: boolean;
@@ -54,12 +65,21 @@ interface AetherState {
   // Opportunity mode — nodes drift toward football
   opportunityMode: boolean;
   setOpportunityMode: (active: boolean) => void;
+
+  // Guided demo
+  demoRunning: boolean;
+  setDemoRunning: (running: boolean) => void;
+  demoStep: number;
+  setDemoStep: (step: number) => void;
 }
 
 let uid = 0;
 const nextId = () => `${++uid}`;
 
 export const useAetherState = create<AetherState>((set) => ({
+  appMode: 'universe',
+  setAppMode: (appMode) => set({ appMode }),
+
   mode: 'reality',
   setMode: (mode) => set({ mode }),
   hoveredNode: null,
@@ -71,6 +91,9 @@ export const useAetherState = create<AetherState>((set) => ({
   showOpening: true,
   setShowOpening: (showOpening) => set({ showOpening }),
 
+  matchDnaOpen: false,
+  setMatchDnaOpen: (matchDnaOpen) => set({ matchDnaOpen }),
+
   frozen: false,
   setFrozen: (frozen) => set({ frozen }),
 
@@ -80,10 +103,7 @@ export const useAetherState = create<AetherState>((set) => ({
   shockwaves: [],
   addShockwave: (sw) =>
     set((s) => ({
-      shockwaves: [
-        ...s.shockwaves,
-        { ...sw, id: nextId(), createdAt: Date.now() },
-      ],
+      shockwaves: [...s.shockwaves, { ...sw, id: nextId(), createdAt: Date.now() }],
     })),
   removeShockwave: (id) =>
     set((s) => ({ shockwaves: s.shockwaves.filter((w) => w.id !== id) })),
@@ -91,10 +111,7 @@ export const useAetherState = create<AetherState>((set) => ({
   echoRings: [],
   addEchoRing: (ring) =>
     set((s) => ({
-      echoRings: [
-        ...s.echoRings.slice(-15),
-        { ...ring, id: nextId() },
-      ],
+      echoRings: [...s.echoRings.slice(-15), { ...ring, id: nextId() }],
     })),
 
   spaceVisionActive: false,
@@ -102,4 +119,9 @@ export const useAetherState = create<AetherState>((set) => ({
 
   opportunityMode: false,
   setOpportunityMode: (opportunityMode) => set({ opportunityMode }),
+
+  demoRunning: false,
+  setDemoRunning: (demoRunning) => set({ demoRunning }),
+  demoStep: 0,
+  setDemoStep: (demoStep) => set({ demoStep }),
 }));

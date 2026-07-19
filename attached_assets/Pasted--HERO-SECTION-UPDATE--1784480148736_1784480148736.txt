@@ -1,0 +1,49 @@
+====================================================
+HERO SECTION UPDATE
+====================================================
+
+Keep the existing AETHER wordmark exactly as it is.
+
+Replace the current subtitle completely.
+
+The hero should read:
+
+AETHER
+
+Seeing the Invisible Intelligence of Football
+
+Typography requirements:
+
+- Keep "AETHER" as the large elegant serif logo.
+- Place the subtitle directly underneath.
+- Subtitle should be uppercase with generous letter spacing (~0.25em).
+- Use a refined editorial font that complements the title.
+- Color should be the existing warm cream at approximately 70% opacity.
+- Font size should be around 18–20px on desktop and scale responsively.
+- Add a smooth fade-up animation (approximately 0.8 seconds) after the AETHER logo appears.
+- Maintain generous whitespace between the logo and subtitle.
+- The subtitle should feel luxurious, understated, and premium.
+
+The subtitle should remain visible throughout the experience and reinforce the concept that the universe visualizes the hidden forces behind football rather than traditional statistics.
+
+====================================================
+OVERALL PRODUCT MISSION
+====================================================
+
+Every screen, animation, interaction, and AI explanation should reinforce one central idea:
+
+"Seeing the Invisible Intelligence of Football."
+
+The application should never feel like a football dashboard.
+
+It should feel like the operating system of football itself.
+
+Users should feel like they are exploring the hidden physics of a match rather than reading statistics.
+
+Every visualization must represent an invisible force such as pressure, confidence, tactical space, momentum, opportunity, chemistry, prediction, or decision-making.
+
+Whenever possible, replace numerical data with elegant visual metaphors that are intuitive, beautiful, and emotionally engaging.
+
+The experience should leave judges with one clear impression:
+
+"We've never seen football presented like this before."

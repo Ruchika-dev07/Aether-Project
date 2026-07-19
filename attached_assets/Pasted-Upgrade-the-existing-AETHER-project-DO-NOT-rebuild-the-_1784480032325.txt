@@ -1,0 +1,518 @@
+Upgrade the existing AETHER project.
+
+DO NOT rebuild the application.
+
+DO NOT change the existing visual identity.
+
+Keep the premium editorial aesthetic, the floating football, the purple + cream palette, and the cinematic motion.
+
+Instead, transform AETHER into a polished product that tells a clear story and is suitable for a 2-minute hackathon demo.
+
+====================================================
+OVERALL PRODUCT STRUCTURE
+====================================================
+
+AETHER now has TWO MODES.
+
+At the top navigation add:
+
+----------------------------------------------------
+AETHER
+
+[ Universe ]      [ Match Buddy ]
+----------------------------------------------------
+
+Universe is selected by default.
+
+Universe = immersive AI visualization.
+
+Match Buddy = practical AI companion.
+
+Both share the exact same design language.
+
+Transitions between them should fade and morph smoothly.
+
+====================================================
+UNIVERSE MODE
+====================================================
+
+This is NOT a dashboard.
+
+It is the AI's mental model of a football match.
+
+Everything in the universe has meaning.
+
+The football is the AI Core.
+
+It continuously processes the match.
+
+Around it orbit invisible forces instead of statistics.
+
+Each object should have a label that appears on hover.
+
+Examples:
+
+Pressure
+
+Momentum
+
+Confidence
+
+Opportunity
+
+Passing Network
+
+Defensive Shape
+
+Attacking Width
+
+Space Control
+
+Crowd Energy
+
+Player Chemistry
+
+Future Paths
+
+VAR Confidence
+
+Every object should move differently.
+
+Nothing should feel random.
+
+====================================================
+SIMPLIFY THE VISUALS
+====================================================
+
+Reduce visual clutter.
+
+Remove approximately 35% of random background ribbons.
+
+Reduce particle density by 30%.
+
+Slow all animations slightly.
+
+Make the football the strongest visual focus.
+
+Everything else should support it.
+
+The universe should feel luxurious rather than chaotic.
+
+====================================================
+REALITY / FUTURE / ALTERNATIVE
+====================================================
+
+Give each mode a clear purpose.
+
+REALITY
+
+Visualizes what is happening right now.
+
+Show:
+
+Current momentum
+
+Current pressure
+
+Current passing network
+
+Current tactical shape
+
+Current confidence
+
+FUTURE
+
+Visualizes the three most likely AI predicted futures.
+
+Clicking Future causes three beautiful prediction branches to grow organically from the football.
+
+Each branch represents:
+
+Goal
+
+Counterattack
+
+Set Piece
+
+Each branch contains:
+
+Probability
+
+Reasoning
+
+Key player
+
+Estimated timing
+
+Alternative branches slowly fade while the most likely branch glows.
+
+ALTERNATIVE
+
+Visualizes how the match changes if ONE event changes.
+
+Examples:
+
+Penalty missed
+
+VAR overturned
+
+Different substitution
+
+Red card avoided
+
+The entire universe reorganizes itself.
+
+Passing ribbons bend differently.
+
+Momentum changes.
+
+Pressure fields relocate.
+
+Show the text:
+
+"Football is not one timeline.
+It is thousands of possible futures."
+
+====================================================
+BUTTONS
+====================================================
+
+GOAL
+
+Creates a massive expanding shockwave.
+
+Particles freeze briefly.
+
+Confidence cloud expands.
+
+Echo ring remains forever.
+
+COUNTER
+
+Opportunity nodes accelerate toward the football.
+
+Passing ribbons become straighter.
+
+Camera speeds up slightly.
+
+AI explains why.
+
+VAR
+
+Universe freezes.
+
+Animated tactical overlays appear.
+
+Draw:
+
+Offside line
+
+Contact point
+
+Ball trajectory
+
+Decision confidence
+
+FREEZE TIME
+
+Everything stops.
+
+Particles.
+
+Football.
+
+Camera.
+
+AI tactical annotations animate in.
+
+Show:
+
+Next event
+
+Danger zone
+
+Key player
+
+Time until likely event
+
+SPACE VISION
+
+Hide players.
+
+Instead highlight dangerous EMPTY SPACES.
+
+Large translucent breathing bubbles appear where attacks are likely.
+
+ENTER THE BALL
+
+Camera flies inside the football.
+
+Inside:
+
+Passing lanes become glowing tunnels.
+
+Defenders become gravity wells.
+
+Future branches become luminous roads.
+
+====================================================
+NEW FEATURE
+====================================================
+
+MATCH DNA
+
+Add a floating DNA helix beside the football.
+
+Clicking it opens "Match DNA".
+
+Instead of numbers,
+
+visualize:
+
+Aggression
+
+Possession
+
+Creativity
+
+Tempo
+
+Pressing
+
+Composure
+
+Transition Speed
+
+Each strand pulses differently.
+
+Display:
+
+"Every match has its own tactical DNA."
+
+====================================================
+HIDDEN HERO AI
+====================================================
+
+Keep Hidden Heroes.
+
+Expand it.
+
+Explain WHY the player matters.
+
+Examples:
+
+Recovered possession.
+
+Created passing triangles.
+
+Pulled defenders away.
+
+Opened space.
+
+Pressed effectively.
+
+Feature women's football by default.
+
+====================================================
+MATCH BUDDY MODE
+====================================================
+
+Keep the same premium aesthetic.
+
+This mode is designed for casual fans.
+
+Include four beautiful sections.
+
+1.
+
+Today's Match
+
+Large editorial cards.
+
+Flags.
+
+Competition.
+
+Kickoff time.
+
+One sentence:
+
+"Why this match matters."
+
+2.
+
+Team Explorer
+
+Beautiful player cards.
+
+Star players.
+
+Fun facts.
+
+Achievements.
+
+AI summaries.
+
+3.
+
+Ask Anything
+
+Modern AI chat.
+
+Supports voice.
+
+Example questions:
+
+What is offside?
+
+Why was that a yellow card?
+
+Who is the best player?
+
+Explain VAR simply.
+
+Use built-in predefined answers with optional LLM fallback.
+
+4.
+
+Watch Along
+
+Live AI commentary.
+
+Instead of repeating commentary,
+
+explain the game simply.
+
+Example:
+
+"Barcelona are intentionally slowing the tempo to keep possession."
+
+====================================================
+PREMIUM MOTION
+====================================================
+
+Everything should move with spring physics.
+
+Cards gently drift.
+
+Camera slowly breathes.
+
+Hover creates depth.
+
+Mouse movement creates parallax.
+
+Particles avoid the cursor.
+
+Nothing should snap instantly.
+
+====================================================
+VISUAL QUALITY
+====================================================
+
+Editorial luxury.
+
+Apple keynote quality.
+
+Dribbble quality.
+
+Avoid gaming UI.
+
+Avoid dashboards.
+
+Avoid generic cards.
+
+Everything should feel like an interactive museum.
+
+====================================================
+ONBOARDING
+====================================================
+
+First time the app opens.
+
+Display:
+
+Football has always been watched from the outside.
+
+AETHER lets you experience the invisible intelligence inside the match.
+
+Press Begin Journey.
+
+The football unfolds.
+
+The universe appears.
+
+====================================================
+GUIDED DEMO
+====================================================
+
+Add a "Start Demo" button.
+
+When clicked,
+
+automatically guide the camera through the experience.
+
+Sequence:
+
+1.
+
+Universe introduction.
+
+2.
+
+Momentum.
+
+3.
+
+Future prediction.
+
+4.
+
+Freeze Time.
+
+5.
+
+Alternative Timeline.
+
+6.
+
+Enter the Ball.
+
+7.
+
+Match DNA.
+
+8.
+
+Hidden Hero.
+
+9.
+
+Switch to Match Buddy.
+
+10.
+
+Ask the AI:
+
+"What is offside?"
+
+Show the answer.
+
+End with the football reassembling itself.
+
+Display:
+
+Football isn't just watched anymore.
+
+It's understood.
+
+====================================================
+FINAL GOAL
+====================================================
+
+The application should feel like an Apple product demo mixed with a futuristic football museum.
+
+Every interaction should have a purpose.
+
+Every animation should tell part of the story.
+
+The experience should be memorable, emotionally engaging, technically impressive, and polished enough that judges immediately understand the concept while still feeling surprised by the presentation.
