@@ -1,0 +1,492 @@
+Build an award-winning futuristic web application called "AETHER".
+
+AETHER is NOT a football analytics dashboard.
+
+It is an interactive 3D universe that visualizes the invisible intelligence inside a football match.
+
+The objective is to create a hackathon demo that immediately surprises judges within the first three seconds.
+
+The application should feel closer to an interactive art installation than a traditional sports website.
+
+==================================================
+TECH STACK
+==================================================
+
+Use:
+
+Next.js
+React
+TypeScript
+TailwindCSS
+Framer Motion
+Three.js
+React Three Fiber
+React Drei
+GSAP where appropriate
+
+Everything must be production quality.
+
+No placeholder bootstrap components.
+
+Everything should be custom.
+
+==================================================
+FIRST IMPRESSION
+==================================================
+
+When the website opens:
+
+The screen is almost black but not pure black.
+
+Background color:
+#221C2E
+
+A giant floating 3D football slowly rotates in the exact center.
+
+The football should NOT look like a normal model.
+
+Its panels are separated slightly.
+
+Inside every gap are flowing particles.
+
+Thin glowing thread-like energy flows through the seams.
+
+The football slowly breathes.
+
+Tiny constellation particles orbit around it.
+
+Very subtle cinematic depth of field.
+
+Camera slowly drifts.
+
+No static camera.
+
+The football should feel sacred.
+
+After 2 seconds...
+
+The title fades in.
+
+AETHER
+
+Living Intelligence of Football
+
+Then the football gently opens into floating pieces.
+
+The entire application grows out from inside the football.
+
+It should feel magical.
+
+==================================================
+MAIN EXPERIENCE
+==================================================
+
+The football remains floating in the center throughout the experience.
+
+Around it exists an infinite floating universe.
+
+Nothing is flat.
+
+Nothing feels like a website.
+
+Everything exists in 3D space.
+
+Floating objects orbit around the football.
+
+Objects include:
+
+Momentum
+
+Pressure
+
+Passing Network
+
+Future Paths
+
+VAR
+
+Predictions
+
+AI Analysis
+
+Crowd Energy
+
+Space Control
+
+Player Confidence
+
+Every object has its own unique animation.
+
+No two objects move the same way.
+
+Everything uses spring physics.
+
+==================================================
+MATCH UNIVERSE
+==================================================
+
+Represent the match as floating living structures.
+
+NOT cards.
+
+NOT tables.
+
+NOT graphs.
+
+Examples:
+
+Passing lanes become flowing ribbons.
+
+Momentum becomes moving waves.
+
+Pressure becomes expanding fields.
+
+Player confidence becomes floating crystals.
+
+Goal probability becomes growing trees.
+
+Space becomes translucent bubbles.
+
+Crowd energy becomes particle storms.
+
+VAR becomes floating transparent rings.
+
+Prediction branches become growing roots.
+
+Everything constantly moves.
+
+==================================================
+FOOTBALL GRAVITY
+==================================================
+
+The football itself affects the universe.
+
+As momentum changes
+
+the football emits invisible gravity.
+
+Nearby objects are physically pulled.
+
+Passing ribbons stretch.
+
+Prediction trees bend.
+
+Momentum waves collide.
+
+Pressure fields distort.
+
+The world reacts.
+
+==================================================
+PARTICLE SYSTEM
+==================================================
+
+NO generic glowing dots.
+
+Create multiple particle systems.
+
+Paper fibers
+
+Dust
+
+Thread particles
+
+Tiny stars
+
+Ribbon fragments
+
+Ink particles
+
+Floating football stitch fragments
+
+Everything moves differently.
+
+When the mouse moves
+
+particles avoid the cursor.
+
+When clicking
+
+particles explode outward.
+
+When scrolling
+
+particles slowly spiral.
+
+==================================================
+AI FEATURES
+==================================================
+
+Include these modules.
+
+1.
+
+AI Match Analyst
+
+Uses LLM generated tactical explanations.
+
+Example:
+
+"The left half-space has become overloaded, forcing defensive compression."
+
+2.
+
+Momentum Engine
+
+Represented as flowing energy.
+
+Not numbers.
+
+3.
+
+Future Vision
+
+When user clicks the football
+
+three possible futures physically grow out of the football like branches.
+
+Each branch has
+
+AI prediction
+
+Win %
+
+Reasoning
+
+Key player
+
+Expected event
+
+Branches animate beautifully.
+
+4.
+
+VAR Intelligence
+
+Selecting a controversial event creates expanding transparent rings showing
+
+offside
+
+contact
+
+trajectory
+
+decision confidence
+
+5.
+
+Hidden Hero AI
+
+Uses AI to identify players making invisible contributions.
+
+Example:
+
+"Player #6 never scored but increased midfield stability by 27%."
+
+==================================================
+UNIQUE INTERACTIONS
+==================================================
+
+Hovering over any object
+
+nearby objects react.
+
+Dragging the football rotates the entire universe.
+
+Double click
+
+camera flies inside the football.
+
+Inside the football exists another miniature football universe.
+
+This recursive effect should amaze judges.
+
+Press SPACE
+
+switches between
+
+Reality
+
+Future
+
+Alternative Timeline
+
+Every transition should be cinematic.
+
+==================================================
+WOMEN'S FOOTBALL
+==================================================
+
+The application proudly celebrates women's football.
+
+Landing animation starts with abstract silhouettes inspired by iconic women's football moments.
+
+Default featured match should be a women's match.
+
+Create a beautiful section called
+
+Hidden Heroes
+
+highlighting underrated women's players.
+
+Never make it feel like a separate feature.
+
+Integrate it naturally.
+
+==================================================
+MOTION DESIGN
+==================================================
+
+Everything moves.
+
+Nothing is static.
+
+Every animation uses easing.
+
+Objects float.
+
+Rotate.
+
+Breathe.
+
+Pulse.
+
+Drift.
+
+Expand.
+
+Contract.
+
+The interface should feel alive.
+
+==================================================
+CAMERA
+==================================================
+
+Camera continuously moves.
+
+Very slowly.
+
+Like floating in space.
+
+Small parallax.
+
+Mouse movement affects camera.
+
+Objects closer move more.
+
+==================================================
+UI STYLE
+==================================================
+
+Luxury editorial design.
+
+NOT cyberpunk.
+
+NOT gaming.
+
+NOT dashboards.
+
+Color Palette
+
+Deep Plum
+Cream
+Soft Lavender
+Muted Rose
+Warm Graphite
+
+Typography
+
+Massive elegant headings.
+
+Tiny labels.
+
+Beautiful spacing.
+
+Rounded geometry.
+
+Soft shadows.
+
+Matte materials.
+
+Everything feels premium.
+
+==================================================
+BACKGROUND
+==================================================
+
+Animated volumetric fog.
+
+Tiny stars.
+
+Fabric-like noise.
+
+Floating thread particles.
+
+Very subtle moving light rays.
+
+Depth.
+
+==================================================
+SOUNDS
+==================================================
+
+Very subtle.
+
+Heartbeat.
+
+Distant stadium ambience.
+
+Soft wind.
+
+Muted crowd.
+
+No notification sounds.
+
+==================================================
+DEMO MOMENTS
+==================================================
+
+The demo should contain several "wow" interactions.
+
+Opening football unfolds into the universe.
+
+Dragging football rotates the universe.
+
+Future prediction branches physically grow.
+
+Camera flies inside the football revealing another football universe.
+
+Momentum waves collide.
+
+Particles freeze after a goal then explode outward.
+
+Hidden Hero AI reveals overlooked player.
+
+VAR rings expand beautifully.
+
+Everything should feel cinematic.
+
+==================================================
+QUALITY
+==================================================
+
+Every screen should look Dribbble quality.
+
+Every animation should feel Apple keynote quality.
+
+Every interaction should feel expensive.
+
+No generic admin dashboard layouts.
+
+No charts unless they are artistic.
+
+No ugly buttons.
+
+No default components.
+
+The judges should immediately think
+
+"I have never seen football visualized like this."
+
+Generate clean reusable code with excellent folder structure.
