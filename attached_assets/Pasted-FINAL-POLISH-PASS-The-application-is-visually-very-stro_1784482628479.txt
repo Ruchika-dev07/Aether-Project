@@ -1,0 +1,223 @@
+FINAL POLISH PASS
+
+The application is visually very strong. Do NOT redesign it.
+
+This is now a UX refinement pass focused on making the experience easier to understand while keeping the premium editorial aesthetic.
+
+====================================================
+1. FIX NAVIGATION (HIGHEST PRIORITY)
+====================================================
+
+Currently, once the user enters Match Buddy they cannot easily return to Universe.
+
+Fix this.
+
+The top navigation should always remain visible.
+
+----------------------------------------------------
+
+AETHER
+Seeing the Invisible Intelligence of Football
+
+[ Universe ]    [ Match Buddy ]
+
+----------------------------------------------------
+
+Universe and Match Buddy should function like two tabs.
+
+Users should be able to switch between them instantly at any time.
+
+Do not reload the page.
+
+Maintain all animations and state when switching.
+
+Animate transitions using a soft fade and camera morph.
+
+Never trap the user inside one experience.
+
+====================================================
+2. REDUCE VISUAL CLUTTER
+====================================================
+
+The current universe is slightly too busy.
+
+Reduce visual noise by approximately 40%.
+
+Specifically:
+
+• Remove around 40% of floating ribbons
+• Remove around 35% of decorative particles
+• Remove unnecessary floating geometric objects
+• Keep only objects that communicate a football concept
+
+The universe should feel intentional rather than crowded.
+
+Every remaining object should have a purpose.
+
+====================================================
+3. CREATE A CLEAR VISUAL HIERARCHY
+====================================================
+
+The eye should naturally follow:
+
+1. Football
+2. Active interaction
+3. AI Cards
+4. Orbiting intelligence objects
+5. Background
+
+The football must always be the visual focal point.
+
+Slightly darken and soften background objects.
+
+Reduce opacity of decorative elements.
+
+Increase contrast around the football.
+
+====================================================
+4. MAKE BUTTONS SELF-EXPLANATORY
+====================================================
+
+Each interaction button should have a small tooltip on hover.
+
+Examples:
+
+GOAL
+"Visualize the impact of a goal."
+
+VAR
+"See how AI explains officiating decisions."
+
+FREEZE
+"Pause the match and reveal tactical intelligence."
+
+SPACE
+"Reveal dangerous attacking spaces."
+
+ENTER THE BALL
+"Experience the match from inside the football."
+
+FUTURE
+"Explore AI-generated match futures."
+
+This makes the demo immediately understandable.
+
+====================================================
+5. IMPROVE DISCOVERABILITY
+====================================================
+
+On first launch, softly highlight one recommended interaction at a time.
+
+Suggested order:
+
+1. Future
+2. Freeze Time
+3. Enter the Ball
+4. Match DNA
+5. Match Buddy
+
+Use a subtle glowing outline and a small caption:
+
+"Try this first"
+
+Do not overwhelm the user.
+
+====================================================
+6. ADD A HOME BUTTON
+====================================================
+
+Always display a floating Home button.
+
+Clicking Home resets:
+
+Camera
+
+Football position
+
+Universe
+
+Animations
+
+Returns to the main overview.
+
+====================================================
+7. CLEANER CARDS
+====================================================
+
+Reduce card sizes slightly.
+
+Increase whitespace.
+
+Use fewer words.
+
+Maximum:
+
+Title
+
+One sentence
+
+One insight
+
+No paragraph blocks.
+
+Editorial layouts should breathe.
+
+====================================================
+8. CAMERA
+====================================================
+
+Camera movement should be calmer.
+
+Reduce idle drift by 40%.
+
+Zoom transitions should be smoother.
+
+Never move too quickly.
+
+====================================================
+9. BETTER EMPTY SPACE
+====================================================
+
+Allow more negative space.
+
+Do not fill every area of the screen.
+
+Luxury interfaces intentionally leave room to breathe.
+
+====================================================
+10. MATCH BUDDY
+====================================================
+
+Keep Match Buddy minimal.
+
+Large cards.
+
+Simple navigation.
+
+Easy return to Universe.
+
+Keep the same premium typography and color palette.
+
+====================================================
+11. FINAL EXPERIENCE
+====================================================
+
+The application should feel less like a collection of animations and more like one cohesive story.
+
+Every interaction should guide the user naturally.
+
+The judges should never wonder:
+
+"What do I click next?"
+
+The interface should quietly guide them while preserving a sense of exploration.
+
+Overall inspiration:
+
+Apple product demo × interactive museum × cinematic AI experience.
+
+Keep the magic.
+
+Remove the clutter.
+
+Prioritize clarity without sacrificing elegance.

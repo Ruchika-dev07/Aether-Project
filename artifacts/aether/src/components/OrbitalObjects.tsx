@@ -4,17 +4,14 @@ import { Html } from '@react-three/drei';
 import * as THREE from 'three';
 import { useAetherState } from '@/hooks/useAetherState';
 
+// Trimmed to 6 purposeful objects — each communicates a distinct football concept
 const MODULES = [
-  { id: 'momentum',   name: 'MOMENTUM',          color: '#F5F0E8', radius: 3.5, speed: 0.15, type: 'wave',       isOpportunity: false },
-  { id: 'pressure',   name: 'PRESSURE',           color: '#D4A5B5', radius: 4.2, speed: 0.10, type: 'sphere',     isOpportunity: false },
-  { id: 'passing',    name: 'PASSING NETWORK',    color: '#C9B8E8', radius: 4.8, speed: 0.08, type: 'web',        isOpportunity: true  },
-  { id: 'future',     name: 'FUTURE PATHS',       color: '#8B6BA8', radius: 5.5, speed: 0.05, type: 'tree',       isOpportunity: false },
-  { id: 'var',        name: 'VAR INTEL',          color: '#D4A5B5', radius: 6.0, speed: 0.07, type: 'rings',      isOpportunity: false },
-  { id: 'predictions',name: 'PREDICTIONS',        color: '#F5F0E8', radius: 3.8, speed: 0.18, type: 'crystal',    isOpportunity: true  },
-  { id: 'ai',         name: 'AI ANALYSIS',        color: '#F5F0E8', radius: 5.0, speed: 0.12, type: 'text',       isOpportunity: false },
-  { id: 'crowd',      name: 'CROWD ENERGY',       color: '#3D3545', radius: 6.5, speed: 0.03, type: 'storm',      isOpportunity: false },
-  { id: 'space',      name: 'SPACE CONTROL',      color: '#C9B8E8', radius: 4.5, speed: 0.09, type: 'bubble',     isOpportunity: true  },
-  { id: 'confidence', name: 'PLAYER CONFIDENCE',  color: '#C9B8E8', radius: 5.8, speed: 0.06, type: 'formations', isOpportunity: false },
+  { id: 'momentum', name: 'MOMENTUM',       color: '#F5F0E8', radius: 3.5, speed: 0.15, type: 'wave',   isOpportunity: false },
+  { id: 'pressure', name: 'PRESSURE',       color: '#D4A5B5', radius: 4.2, speed: 0.10, type: 'sphere', isOpportunity: false },
+  { id: 'passing',  name: 'PASSING NETWORK',color: '#C9B8E8', radius: 4.8, speed: 0.08, type: 'web',    isOpportunity: true  },
+  { id: 'future',   name: 'FUTURE PATHS',   color: '#8B6BA8', radius: 5.5, speed: 0.05, type: 'tree',   isOpportunity: false },
+  { id: 'var',      name: 'VAR INTEL',      color: '#D4A5B5', radius: 6.0, speed: 0.07, type: 'rings',  isOpportunity: false },
+  { id: 'space',    name: 'SPACE CONTROL',  color: '#C9B8E8', radius: 4.5, speed: 0.09, type: 'bubble', isOpportunity: true  },
 ];
 
 export function OrbitalObjects() {

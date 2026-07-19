@@ -15,9 +15,9 @@ export function ParticleSystem() {
   );
 }
 
-// Reduced by 30% from original counts (500→350, 1000→700, 300→210)
+// Reduced by ~60% from original counts (500→200, 1000→420, 300→120)
 function DustParticles({ frozen }: { frozen: boolean }) {
-  const count = 350;
+  const count = 200;
   const meshRef = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
   const particles = useMemo(() => (
@@ -72,7 +72,7 @@ function DustParticles({ frozen }: { frozen: boolean }) {
 }
 
 function StarParticles({ frozen }: { frozen: boolean }) {
-  const count = 700;
+  const count = 420;
   const meshRef = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
   const particles = useMemo(() => (
@@ -109,7 +109,7 @@ function StarParticles({ frozen }: { frozen: boolean }) {
 }
 
 function FiberParticles({ frozen }: { frozen: boolean }) {
-  const count = 210;
+  const count = 120;
   const meshRef = useRef<THREE.InstancedMesh>(null);
   const dummy = useMemo(() => new THREE.Object3D(), []);
   const particles = useMemo(() => (

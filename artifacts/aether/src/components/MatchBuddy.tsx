@@ -65,7 +65,7 @@ export function MatchBuddy() {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.6 }}
-      className="absolute inset-0 z-30 bg-[#221C2E] flex flex-col overflow-hidden"
+      className="absolute inset-0 z-30 bg-[#221C2E] flex flex-col overflow-hidden pt-[88px]"
     >
       {/* Ambient glow */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
